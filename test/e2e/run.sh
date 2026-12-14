@@ -5,9 +5,9 @@ cd "$DIR"
 
 SPEC=$1
 
-export PLAYWRIGHT_FULL_DOMAIN=bookworm.com
-export PLAYWRIGHT_APP_DOMAIN=wishlist.bookworm.com
-export PLAYWRIGHT_DEVICE_HOST=wishlist.bookworm.com
+export PLAYWRIGHT_FULL_DOMAIN=trixie.com
+export PLAYWRIGHT_APP_DOMAIN=wishlist.trixie.com
+export PLAYWRIGHT_DEVICE_HOST=wishlist.trixie.com
 export PLAYWRIGHT_DEVICE_USER=user
 export PLAYWRIGHT_DEVICE_PASSWORD=Password1
 export PLAYWRIGHT_SSH_USER=root
